@@ -1,0 +1,4 @@
+local_dist_dir: "dist"
+test_command: "npx testem ci --port 0"
+browsers:
+  - "chrome"

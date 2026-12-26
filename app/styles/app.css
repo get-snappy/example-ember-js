@@ -1,0 +1,5 @@
+/* Ember supports plain CSS out of the box. More info: https://cli.emberjs.com/release/advanced-use/stylesheets/ */
+body { margin: 0; font-family: system-ui, sans-serif; color: #14213d; }
+.page { max-width: 26rem; margin: 2rem auto; padding: 1.5rem; border: 1px solid #dfe3ea; border-radius: 0.75rem; }
+.page h1 { margin: 0 0 1rem; }
+.pay { width: 100%; padding: 14px 0; border: 0; border-radius: 0.5rem; background: #ffc83d; font: inherit; font-weight: 700; }
